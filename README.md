@@ -154,3 +154,4 @@ Built as an exploration of embedded UI design, minimal hardware, and creative el
 
 Open-source for learning and experimentation.
 Feel free to fork, modify, and build upon it.
+hello
