@@ -149,7 +149,6 @@ Snap-on enclosure (Nothing style)
 
 Designed and developed by Rudra
 Built as an exploration of embedded UI design, minimal hardware, and creative electronics.
-need some changes in the main code
 
 📜 License
 
